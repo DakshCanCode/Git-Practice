@@ -1,1 +1,1 @@
-I am learning Git and Github
+Now I am learning how the Git Track works
